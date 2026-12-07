@@ -1,0 +1,7 @@
+IF
+	AreaCheck("AN0450")
+	ActionListEmpty()
+THEN
+	RESPONSE #100
+		RandomWalk()
+END

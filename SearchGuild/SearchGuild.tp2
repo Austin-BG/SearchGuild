@@ -269,6 +269,19 @@ COPY ~%MOD_FOLDER%/cre/ANFather.cre~ ~override/ANFather.cre~
 SAY NAME1 @74
 SAY NAME2 @74
 
+COPY ~%MOD_FOLDER%/cre/ANSQUEL.CRE~ ~override~
+  SAY NAME1 @1100
+  SAY NAME2 @1100
+
+COPY ~%MOD_FOLDER%/cre/ANDONUT.CRE~ ~override~
+  SAY NAME1 @1101
+  SAY NAME2 @1101
+  WRITE_ASCII SCRIPT_OVERRIDE ~ANdonut~ #8
+
+COPY ~%MOD_FOLDER%/cre/ANBGBODY.CRE~ ~override~
+  SAY NAME1 @1102
+  SAY NAME2 @1102
+
 ACTION_IF GAME_IS "bg2ee eet" BEGIN
 ACTION_IF IS_INIANIM BEGIN
 
@@ -308,6 +321,7 @@ EXTEND_TOP ~AR0901.bcs~ ~%MOD_FOLDER%/scripts/AR0901.baf~
 EXTEND_TOP ~AR0902.bcs~ ~%MOD_FOLDER%/scripts/AR0902.baf~
 EXTEND_TOP ~edwin.bcs~ ~%MOD_FOLDER%/scripts/edwin.baf~
 COMPILE ~%MOD_FOLDER%/scripts/AN0450.baf~
+COMPILE ~%MOD_FOLDER%/scripts/ANdonut.baf~
 COMPILE ~%MOD_FOLDER%/scripts/AN0451.baf~
 COMPILE ~%MOD_FOLDER%/scripts/AN0136.baf~
 COMPILE ~%MOD_FOLDER%/scripts/ANcivil1.baf~
@@ -393,6 +407,11 @@ COMPILE ~%MOD_FOLDER%/dlg/ANdragna.d~
 COMPILE ~%MOD_FOLDER%/dlg/ANsysk.d~
 COMPILE ~%MOD_FOLDER%/dlg/ANToB.d~
 
+// Squelch and Donut refer to states in each other's dialogue.
+COMPILE ~%MOD_FOLDER%/dlg/ANsquel.d~ ~%MOD_FOLDER%/dlg/ANdonut.d~
+  USING ~%MOD_FOLDER%/tra/%LANGUAGE%/setup.tra~
+        ~%MOD_FOLDER%/tra/%LANGUAGE%/ANsquel.tra~
+
 // Smiling Imp's Coran crossmod talks
 ACTION_IF FILE_EXISTS_IN_GAME ~7XCoranJ.dlg~ BEGIN
 COMPILE ~%MOD_FOLDER%/dlg/crossmod/SmilingImp_Coran.d~ USING ~%MOD_FOLDER%/tra/%LANGUAGE%/crossmod.tra~
@@ -409,7 +428,7 @@ COMPILE ~%MOD_FOLDER%/dlg/crossmod/SmilingImp_Xzar.d~ USING ~%MOD_FOLDER%/tra/%L
 END
 
    // If a EE-version is installed, change the journal entries to adapt it 
-ADD_JOURNAL @1000 @1001 @1002 @1003 @1004 @1005 @1006 @1007 @1008 @1009 @1010 @1011 @1012 @1013 @1014 @1015 @1016 @1017 @1018 @1019 @1020 @1021 @1022 @1023 @1024 @1025 USING ~%MOD_FOLDER%/tra/%LANGUAGE%/setup.tra~ 
+ADD_JOURNAL @1000 @1001 @1002 @1003 @1004 @1005 @1006 @1007 @1008 @1009 @1010 @1011 @1012 @1013 @1014 @1015 @1016 @1017 @1018 @1019 @1020 @1021 @1022 @1023 @1024 @1025 @1103 @1104 @1105 @1106 @1107 USING ~%MOD_FOLDER%/tra/%LANGUAGE%/setup.tra~
 
 // Добавляем вход на новую локацию гильдии
 COPY_EXISTING ~AR0400.are~ ~override~
