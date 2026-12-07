@@ -327,25 +327,25 @@ Nous avons raconté à Rosie tout ce que nous avions pu découvrir. Elle poursui
 // Detective Guild Tasks
 @1100 = ~Squelch~
 @1101 = ~Donut~
-@1102 = ~Corpse Cart Driver~
+@1102 = ~Conducteur de la charrette des morts~
 
 // Courier quest journal entries
-@1103 = ~The Belated Dispatch — Delivered in Full
+@1103 = ~La dépêche tardive — Livrée à temps
 
-The very first mission of our courier, Squelch, has concluded with a brilliant success. The retired city guardsman hired as an escort deterred the roadside bandits along the highway to Crimmor, while our official letter to the Crimmor watch helped the courier find Lady Irille in the Purse Ward without any needless delays or bribes. Lady Irille received the message from her deceased brother after fifty long years. The moment the sealed scroll case was opened by its rightful recipient, the ancient magic dissipated, and the golem shards in Colin's cellar were laid to rest forever. Furthermore, we have an unexpected addition to the guild—a big cat named Donut.~
+La toute première mission de notre coursier, Squelch, s'est soldée par un brillant succès. Le garde de la cité à la retraite engagé comme escorte a dissuadé les bandits de grand chemin sur la route de Crimmor, tandis que notre lettre officielle adressée au guet de Crimmor a aidé le coursier à retrouver Dame Irille dans le quartier de Purse Ward sans retards inutiles ni pots-de-vin. Cinquante longues années plus tard, Dame Irille a enfin reçu les dernières nouvelles de son défunt frère. Dès qu'elle a ouvert l'étui scellé, l'ancienne magie s'est dissipée et les fragments du golem dans la cave de Colin ont trouvé le repos éternel. Squelch a reçu de Dame Irille une généreuse récompense, et Colin a également réglé tout ce qu'il nous devait. De plus, la guilde compte un nouveau venu inattendu : un gros chat nommé Donut.~
 
-@1104 = ~The Belated Dispatch — The Fallen Courier
+@1104 = ~La dépêche tardive — Le messager tombé au champ d'honneur
 
-The driver of the city corpse cart brought foul news. Our new courier was ambushed by bandits along the River Road—the highway to Crimmor. The brigands took his gold, his cart, and his horse, but they failed to pry open his stiffened fingers; until his very end, Squelch held fast to our guild's badge. He could only be identified by this emblem and his name-scrawled scarf. The contract is a total failure, and the guild has lost both a courier and its gold for nothing.~
+Le conducteur de la charrette des morts de la cité a apporté de sinistres nouvelles. Notre nouveau coursier est tombé dans une embuscade tendue par des brigands sur la Route de la Rivière — la voie menant à Crimmor. Les bandits lui ont pris son or, sa charrette et son cheval, mais n'ont jamais réussi à desserrer ses doigts raidis : jusqu'à son dernier souffle, Squelch a serré fermement l'insigne de notre guilde. On n'a pu l'identifier que grâce à cet emblème et à son foulard brodé à son nom. Le contrat est un échec total, et la guilde a perdu un employé ainsi que son or en pure perte.~
 
-@1105 = ~The Belated Dispatch — A Blast on the River Road
+@1105 = ~La dépêche tardive — Explosion sur la Route de la Rivière
 
-Squelch returned on foot, bearing bleak news. He was ambushed by a band of brigands along the road. Mistaking the unarmed courier for an ordinary stonemason, they dumped the golem shards onto the path and attempted to pry open the sealed dispatch meant for Lady Irille. However, the fifty-year-old scroll case itself was warded by powerful magic—the ensuing blast blew the bandits, the cart, and the horse to pieces. Squelch survived only because he hid in a ditch just in time. With the destruction of the scroll case, the magic dissipated, and the stones fell dead still forever by the wayside of the River Road. The delivery to Crimmor is a failure, but at least Squelch is alive, Colin in the Slums is no longer plagued by that uncanny business, and he has paid the guild our agreed fee. On his way back, Squelch also rescued a big ginger cat named Donut from a tree and brought him to the guild. One could consider it a consolation prize of some sort—albeit a rather gluttonous one.~
+Squelch est revenu à pied, porteur de sombres nouvelles. Il est tombé dans une embuscade tendue par des brigands sur la route. Prenant le coursier désarmé pour un simple tailleur de pierre, ils ont jeté les débris du golem sur le bas-côté et n'ont pas pris la peine de le poursuivre. En revanche, ils ont tenté d'ouvrir l'étui scellé destiné à Dame Irille. Mais le message vieux d'un demi-siècle était protégé par une puissante magie — l'explosion a réduit en pièces les bandits, la charrette et le cheval. Squelch n'a survécu que parce qu'il s'est caché dans un fossé à temps. Avec la destruction de l'étui, la magie s'est dissipée et les pierres se sont figées à jamais au bord de la Route de la Rivière. La livraison à Crimmor a échoué, mais au moins Squelch est sain et sauf, Colin dans les Bas-Quartiers n'est plus tourmenté par cette diablerie, et il a versé à la guilde la somme convenue. Sur le chemin du retour, Squelch a également sauvé un gros chat roux nommé Donut perché dans un arbre et l'a ramené à la guilde. On peut considérer cela comme une sorte de lot de consolation — certes plutôt glouton.~
 
-@1106 = ~The Belated Dispatch — Out of Sight, Out of Mind
+@1106 = ~La dépêche tardive — Loin des yeux, loin du cœur
 
-It seemed unwise to risk our courier for the sake of an elusive half-elf on the border of Amn. By my order, Squelch wrenched the golem's arm from Colin's cellar and tossed it, along with all the restless stones, onto the Athkatla city dump. As for the scroll case, it now rests at the bottom of the sea, taking all its secrets with it. Colin's cellar is clear now; he has paid for our work.~
+Risquer la vie de notre coursier pour une demi-elfe insaisissable à la frontière d'Amn m'a semblé déraisonnable. Sur mon ordre, Squelch a arraché le bras du golem de la cave de Colin et l'a jeté, avec tous les fragments agités, à la décharge municipale d'Athkatla. Quant à l'étui contenant le message, il repose désormais au fond de la mer, emportant avec lui tous ses secrets. La cave de Colin est déblayée, et il a payé notre travail.~
 
-@1107 = ~The Belated Dispatch — Mission Cancelled
+@1107 = ~La dépêche tardive — Mission annulée
 
-I decided that sending Squelch on a forty-five-mile journey to Crimmor was an unwarranted risk for the guild. The dispatch is fifty years late, and the roads are far too dangerous for an unarmed peasant. Squelch will remain at headquarters for safer local deliveries. Colin will have to deal with his stones on his own, but my courier's skin is worth more than a ghost of a chance.~
+Envoyer Squelch parcourir quarante-cinq milles jusqu'à Crimmor aurait été un risque injustifié pour la guilde. La dépêche a cinquante ans de retard, et les routes sont bien trop dangereuses pour un homme seul. Squelch restera au quartier général pour des livraisons locales plus sûres. Colin devra se débrouiller seul avec ses pierres, mais la peau de mon coursier vaut bien plus qu'une chance infime.~

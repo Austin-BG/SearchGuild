@@ -409,8 +409,6 @@ COMPILE ~%MOD_FOLDER%/dlg/ANToB.d~
 
 // Squelch and Donut refer to states in each other's dialogue.
 COMPILE ~%MOD_FOLDER%/dlg/ANsquel.d~ ~%MOD_FOLDER%/dlg/ANdonut.d~
-  USING ~%MOD_FOLDER%/tra/%LANGUAGE%/setup.tra~
-        ~%MOD_FOLDER%/tra/%LANGUAGE%/ANsquel.tra~
 
 // Smiling Imp's Coran crossmod talks
 ACTION_IF FILE_EXISTS_IN_GAME ~7XCoranJ.dlg~ BEGIN

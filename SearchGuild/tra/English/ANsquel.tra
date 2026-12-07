@@ -67,10 +67,8 @@
 @63 = ~Lady Irille was so grateful to the Detective Guild of Athkatla that she showered us with coin well beyond measure—there was enough for a bonus for your guardsman, and a pair of new boots for myself, and still a lion's share left for the guild's coffers! We even had a drink to her health at the tavern, the guardsman and I. But I didn't squander it, brought nearly the whole reward back intact, my <LADYLORD>! And a potion from her as well. Lady Irille said it's mighty powerful, she did. *The courier hands you the pouch and mysteriously shimmering potion.* As for Colin from the Slums, he already knows—them stones left in his cellar haven't nudged an inch since. He wept with joy and paid out every single coin he owed.~
 @64 = ~Excellent work, Squelch. You have done well.~
 @65 = ~Thank you, my <LADYLORD>! And as it happens, I returned not alone…~
-@66 = ~Meow!~[ANDON02]
 @67 = ~*Beaming with pride, he unbuckles his pack and pulls out a surprisingly fat, ginger cat.* Meet Donut, my <LADYLORD>! A gift from a forest witch named Tusya, just outside of Crimmor. Well, I was passin' through the woods when I heard her hollerin'. Turned out, this fat fellow here had climbed way up a tall pine and got himself proper stuck, too scared to even squeak! I scrambled up and hauled him down. Tusya was so pleased she said she already had a black cat—as a proper witch should—and didn't need a ginger glutton eatin' all her pies. So she gave him to me!~
 @68 = ~By the gods, Squelch, he looks less like a "daredevil" and more like a furry boulder! With an appetite like that, he'll probably eat through all the guild's winter rations by tomorrow. *You sigh, but gently pat the cat behind the ears.* Oh well... put him in the archive. If he manages to stay awake, he can guard our old cases and catch some mice. At least the records will be safe. Mind you, you'll be cleanin' his litter-box yourself. And don't you dare hope for a raise because of this "gift." If anything, we'll have to shell out a fortune just to satisfy this beast's appetite... a rather fluffy beast, I must admit.~
-@69 = ~Mrrr-p?~[ANDON01]
 
 // Squelch Returns to the Guild (V2)
 @70 = ~Are you the head of the detective guild, my <LADYLORD>? Good. I drive the corpse cart, gatherin' bodies. Your boy—Squelch—he was hacked to pieces just three miles out of Athkatla, attacked right on the road. Bandits, most like. The wolves got to him after, so there wasn't much left to bury, truth be told, but I put what remained of his arm in the dirt out in the woods. Had a hell of a time pryin' the badge from his fingers. That name-scrawled scarf of his and the badge were how I figured he was one of yours. I brought 'em back to the guild. Don't you worry none, I've already been paid for my trouble. My condolences, then.~
@@ -88,10 +86,8 @@
 @80 = ~The mission is a partial failure, but it is well that you survived. Rest up, you have had a difficult day.~
 @81 = ~Thank you, my <LADYLORD>. A rough one it was, sure enough. Still a shame I didn't make it to Crimmor, though. Always dreamt of seein' the Caravan City.~
 @82 = ~And as it happens, I returned not alone, my <LADYLORD>. *He unties his courier bag and gently pulls out a fat, ginger cat.* On the way back, see, I took a turn into the woods. Then I hear some woman hollerin' in the forest. Turned out to be a local witch named Tusya. This ginger loafer here had climbed up to the very top of an old pine out of fright, and couldn't get himself down. So, I scrambled up and hauled the poor pet down. Tusya was so pleased she gave me some coppers, and then shoves the cat into my arms—says take this glutton away, he's eaten all her pies and ain't good for nothin'. His name is Donut.~
-@83 = ~Meow!~[ANDON02]
 @84 = ~My dad used to tell me we kept a cat once... back when we lived in Neverwinter, when we were a bit better off. But then he got tangled up in politics, and our family had to pack up and move out to Eshpur. Just thought, well... we're a pair now, Donut and me. Two of a kind, who didn't quite make it. Could he stay here at the guild, my <LADYLORD>? I doubt he'll do much mousin', bein' so lazy, but he could sit quietly in the archives... I'll look after him myself, honor bright.~
 @85 = ~Look at how fat he is—I highly doubt he cares for mice; more likely he was hunting for pies. *You sigh, but gently scratch the cat behind the ears.* Oh well... take him to the archive. If he is even capable of staying awake, he can guard our old cases and catch mice. At least the reports will be safe. And don't you dare hope for a raise because of this "gift." On the contrary, we will have to shell out a fortune just to cover this beast's appetite... a rather fluffy beast, I must admit.~
-@86 = ~*Purrs loudly.*~[ANDON03]
 
 // V4: THE UTILITY MISSION (DUNGEON DUMP & DISPATCH DISPOSAL)
 @87 = ~Your task is done, my <LADYLORD>. Went over to Colin's in the Slums, used a crowbar to wrench that golem hand right out of the foundation.~
@@ -109,8 +105,3 @@
 @97 = ~Just breakin' in these new boots, is all. A good pair of boots is everything in my line of work. Thank you for lookin' out for me, my <LADYLORD>.~
 @98 = ~Soon as I dry off a bit, it's back to runnin' dispatches for me, my <LADYLORD>. By the gods, Amn's weather is a real treat compared to that gods-forsaken Maztica. Anyone tells you they got a wet spell and a dry spell over there—don't believe 'em. Truth is, it never dries out over there, not for a single day. It's one of two things: either you're bein' eaten alive by skeeters the size of chickens, five minutes a day when the downpour takes a breather, or them critters get washed away ahead of schedule by boilin' water pourin' from the sky.~
 @99 = ~Everything's goin' well, my <LADYLORD>, settlin' in bit by bit. Fine guild this is. Compared to my old reed barracks back in New Amn, this place is pure paradise. Reckon Ao made Maztica just so even the lowest beggar in the Slums would think his damp hovel was a palace. *Chuckles.*~
-
-// Donut's ambient dialogue
-@200 = ~Mrrr-p?~[ANDON01]
-@201 = ~Meow!~[ANDON02]
-@202 = ~Mrr-mrrr...~[ANDON03]
