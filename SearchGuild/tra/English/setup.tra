@@ -320,3 +320,29 @@ The innkeeper from the Umar Hills, told us that Melanie did indeed stay with the
 @1025 = ~The Case of the Missing Sailor
 
 We told Rosie everything we could find out. Rosie will continue the search herself. Case closed... one way or another.~
+
+// Detective Guild Tasks
+@1100 = ~Squelch~
+@1101 = ~Donut~
+@1102 = ~Corpse Cart Driver~
+
+// Courier quest journal entries
+@1103 = ~The Belated Dispatch — Delivered in Full
+
+The very first mission of our courier, Squelch, has concluded with a brilliant success. The retired city guardsman hired as an escort deterred the roadside bandits along the highway to Crimmor, while our official letter to the Crimmor watch helped the courier find Lady Irille in the Purse Ward without any needless delays or bribes. Lady Irille received the message from her deceased brother after fifty long years. The moment the sealed scroll case was opened by its rightful recipient, the ancient magic dissipated, and the golem shards in Colin's cellar were laid to rest forever. Furthermore, we have an unexpected addition to the guild—a big cat named Donut.~
+
+@1104 = ~The Belated Dispatch — The Fallen Courier
+
+The driver of the city corpse cart brought foul news. Our new courier was ambushed by bandits along the River Road—the highway to Crimmor. The brigands took his gold, his cart, and his horse, but they failed to pry open his stiffened fingers; until his very end, Squelch held fast to our guild's badge. He could only be identified by this emblem and his name-scrawled scarf. The contract is a total failure, and the guild has lost both a courier and its gold for nothing.~
+
+@1105 = ~The Belated Dispatch — A Blast on the River Road
+
+Squelch returned on foot, bearing bleak news. He was ambushed by a band of brigands along the road. Mistaking the unarmed courier for an ordinary stonemason, they dumped the golem shards onto the path and attempted to pry open the sealed dispatch meant for Lady Irille. However, the fifty-year-old scroll case itself was warded by powerful magic—the ensuing blast blew the bandits, the cart, and the horse to pieces. Squelch survived only because he hid in a ditch just in time. With the destruction of the scroll case, the magic dissipated, and the stones fell dead still forever by the wayside of the River Road. The delivery to Crimmor is a failure, but at least Squelch is alive, Colin in the Slums is no longer plagued by that uncanny business, and he has paid the guild our agreed fee. On his way back, Squelch also rescued a big ginger cat named Donut from a tree and brought him to the guild. One could consider it a consolation prize of some sort—albeit a rather gluttonous one.~
+
+@1106 = ~The Belated Dispatch — Out of Sight, Out of Mind
+
+It seemed unwise to risk our courier for the sake of an elusive half-elf on the border of Amn. By my order, Squelch wrenched the golem's arm from Colin's cellar and tossed it, along with all the restless stones, onto the Athkatla city dump. As for the scroll case, it now rests at the bottom of the sea, taking all its secrets with it. Colin's cellar is clear now; he has paid for our work.~
+
+@1107 = ~The Belated Dispatch — Mission Cancelled
+
+I decided that sending Squelch on a forty-five-mile journey to Crimmor was an unwarranted risk for the guild. The dispatch is fifty years late, and the roads are far too dangerous for an unarmed peasant. Squelch will remain at headquarters for safer local deliveries. Colin will have to deal with his stones on his own, but my courier's skin is worth more than a ghost of a chance.~
