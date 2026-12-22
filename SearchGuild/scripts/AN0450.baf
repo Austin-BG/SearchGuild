@@ -1,3 +1,40 @@
+// Первое появление Чавка в гильдии (когда гильдия получена)
+IF
+	Global("ANSearchGuild","GLOBAL",26)
+	Global("ANsquelSpawned","AN0450",0)
+THEN
+	RESPONSE #100
+		SetGlobal("ANsquelSpawned","AN0450",1)
+		CreateCreature("ANsquel",[1575.515],0)
+END
+
+// Возвращение Чавка с миссии (варианты 1, 3 или 4)
+IF
+	Global("ANsquelHired","GLOBAL",1)
+	OR(3)
+		Global("ANsquelCase","GLOBAL",1)
+		Global("ANsquelCase","GLOBAL",3)
+		Global("ANsquelCase","GLOBAL",4)
+	GlobalTimerExpired("ANsquelMissionTimer","GLOBAL")
+	Global("ANsquelReturned","AN0450",0)
+THEN
+	RESPONSE #100
+		SetGlobal("ANsquelReturned","AN0450",1)
+		CreateCreature("ANsquel",[1575.515],0)
+END
+
+// Появление возчика трупов (вариант 2 — гибель Чавка)
+IF
+	Global("ANsquelHired","GLOBAL",1)
+	Global("ANsquelCase","GLOBAL",2)
+	GlobalTimerExpired("ANsquelMissionTimer","GLOBAL")
+	Global("ANbgbodySpawned","AN0450",0)
+THEN
+	RESPONSE #100
+		SetGlobal("ANbgbodySpawned","AN0450",1)
+		CreateCreature("ANbgbody",[1415.600],0)
+END
+
 IF
 	Global("ANSearchGuild","GLOBAL",9)
 THEN
